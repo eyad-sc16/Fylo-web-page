@@ -1,0 +1,21 @@
+{
+  "name": "loopstudio Website",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Eyad",
+  "type": "commonjs",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./index.css -o ./output.css",
+    "watch:css": "npx @tailwindcss/cli -i ./index.css -o ./output.css --watch",
+    "start": "parcel index.html",
+    "build": "parcel build index.html --public-url ./"
+  },
+   "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
