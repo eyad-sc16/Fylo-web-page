@@ -1,15 +1,117 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
-/* Themes */
 @theme {
-  /* colors */
+  --color-darkBlue: hsl(217, 28%, 15%);
+  --color-darkBlue1: hsl(218, 28%, 13%);
+  --color-darkBlue2: hsl(216, 53%, 9%);
+  --color-darkBlue3: hsl(219, 30%, 18%);
+  --color-accentCyan: hsl(176, 68%, 64%);
 
-/* brackpoint config*/
   --breakpoint-sm: 480px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 976px;
   --breakpoint-xl: 1440px;
 
+  --font-open-sans: "Open Sans", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
 }
-  /*  */
+
+@layer base {
+  button {
+    @apply cursor-pointer rounded-full;
+  }
+}
+
+@layer components {
+  .feature-box {
+    @apply flex flex-col items-center text-center gap-9;
+  }
+
+  .feature-text-box {
+    @apply flex flex-col items-center gap-3 text-center;
+
+    h3 {
+      @apply text-xl font-bold;
+    }
+
+    p {
+      @apply max-w-md text-lg;
+    }
+  }
+
+  #productive {
+    p {
+      @apply md:text-xl;
+    }
+  }
+
+  .main-box {
+    @apply flex flex-col items-start gap-5 p-8 bg-gray-100 rounded-lg dark:bg-darkBlue3;
+
+    p {
+      @apply max-w-md text-sm md:max-w-xs md:text-xl;
+    }
+
+    .image-box {
+      @apply flex items-center gap-4;
+
+      img {
+        @apply w-10 rounded-full;
+      }
+    }
+  }
+
+  .acounts-image {
+    @apply p-2 rounded-full cursor-pointer bg-darkBlue;
+  }
+
+  .links-container {
+    @apply flex flex-col items-start gap-4 text-white;
+  }
+
+  .number-container {
+    @apply flex justify-center gap-4 items-center;
+
+    p {
+      @apply not-italic text-white;
+    }
+  }
+}
+
+@layer utilities {
+  .flex-col-center {
+    @apply flex flex-col items-start;
+  }
+}
+
+header {
+  button {
+    svg {
+      @apply opacity-60 w-5 h-5;
+    }
+  }
+
+  a {
+    @apply hover:text-accentCyan;
+  }
+}
+
+#hero {
+  background-image: url("images/bg-curvy-light-mode.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.dark #hero {
+  background-image: url("images/bg-curvy-dark-mode.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.ficon:hover {
+  filter: invert(80%) sepia(37%) saturate(7048%) hue-rotate(132deg) brightness(105%) contrast(104%);
+}
