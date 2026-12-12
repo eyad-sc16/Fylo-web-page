@@ -7,6 +7,7 @@
   <meta name="description" content="Keep your files secure, accessible, and easy to share with Fylo.">
   <link rel="icon" type="image/png" href="./images/favicon-32x32.png">
   <link rel="stylesheet" href="./output.css">
+  <script defer src="./script.js"></script>
   <title>Fylo - Home page</title>
 </head>
 
@@ -90,7 +91,8 @@
           alt="People collaborating around a computer"></div>
       <div class="flex flex-col items-start gap-5 md:w-1/2">
         <h2 class="md:text-4xl md:max-w-sm">Stay productive, wherever you are</h2>
-        <p>Never let location be an issue when accessing your files. Fylo has you covered for all your storage needs.</p>
+        <p>Never let location be an issue when accessing your files. Fylo has you covered for all your storage needs.
+        </p>
         <p>Securely share files and folders with friends, family, and colleagues for live collaboration. No email
           attachments required.</p>
         <div class="flex items-center justify-center gap-1 border-b text-accentCyan">
@@ -150,7 +152,8 @@
         <div class="flex flex-col items-center justify-center w-full gap-4 md:flex-row ">
           <input class="flex-1 w-full p-3 px-10 bg-white rounded-full outline-none placeholder:text-gray-400"
             type="email" placeholder="email@example.com" aria-label="Email address">
-          <button type="button" class="w-full p-3 px-10 md:w-fit hover:scale-95 bg-accentCyan">Get Started For Free</button>
+          <button type="button" class="w-full p-3 px-10 md:w-fit hover:scale-95 bg-accentCyan">Get Started For
+            Free</button>
         </div>
       </div>
     </div>
@@ -189,14 +192,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    const themeToggle = document.getElementById("theme-toggle");
-
-    themeToggle.addEventListener("click", () => {
-      const isDark = document.body.classList.toggle("dark");
-      themeToggle.setAttribute("aria-pressed", String(isDark));
-    });
-  </script>
 </body>
 
 </html>
